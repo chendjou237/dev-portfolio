@@ -1,26 +1,14 @@
 export const educations = [
   {
     id: 1,
-    title: "Master Degree",
-    duration: "2024 - Present",
-    institution: "KEYCE ACADEMY",
+    title: "Master's Degree, Information Technology",
+    duration: "2023 - 2025",
+    institution: "The ICT University",
   },
   {
     id: 2,
-    title: "Bachelor Degree",
+    title: "Bachelor's Degree, Computer Software Engineering",
     duration: "2020 - 2023",
-    institution: "KEYCE ACADEMY",
-  },
-  {
-    id: 3,
-    title: "Higher Secondary Certificate",
-    duration: "2018 - 2020",
-    institution: "UNIVERSITY OF YAOUNDE 1 ",
-  },
-  {
-    id: 4,
-    title: "Secondary School Certificate",
-    duration: "2008 - 2018",
-    institution: "HONOR BILINGUAL COMPLEX",
+    institution: "The ICT University",
   }
 ]

@@ -1,38 +1,38 @@
 export const experiences = [
   {
     id: 1,
-    title: 'Head of Tech Department',
-    company: "ANORA Breast Cancer Research Foundation",
-    duration: "(Sept 2023 - Present)"
+    title: 'Head of Software Engineering',
+    company: "ANORA (Intellibra)",
+    duration: "(August 2022 - Present)"
   },
   {
     id: 2,
-    title: 'Chief Technology Officer',
-    company: "CMK Digital Innovation SARL",
-    duration: "(Mai 2023 - PRESENT)"
+    title: 'Senior Software Development Engineer',
+    company: "Sosan Med",
+    duration: "(August 2025 - October 2025)"
   },
   {
     id: 3,
-    title: 'Head of Tech Department',
-    company: "ANORA Breast Cancer Research Foundation",
-    duration: "(Sept 2023 - Present)"
+    title: 'Software Engineer',
+    company: "CMK Digital Innovation",
+    duration: "(July 2023 - October 2025)"
   },
   {
     id: 4,
-    title: 'Software Engineer I',
-    company: "Seven GPS.",
-    duration: "(Jan 2023 - Juin 2023)"
+    title: 'Mobile Application Developer',
+    company: "SevenDMA (Seven Group)",
+    duration: "(March 2023 - November 2023)"
   },
   {
     id: 5,
-    title: "mobile app developer",
-    company: "Einchird Technologies",
-    duration: "(Jul 2022 - Jan 2023)"
+    title: "Software Engineer",
+    company: "Enchird Technologies",
+    duration: "(March 2022 - November 2022)"
   },
   {
     id: 6,
-    title: "App development mentor",
-    company: "The ICT university STEM program",
-    duration: "(August 2022 - October 2022)"
+    title: "Student Mentor, Mobile App Development",
+    company: "STEM IGNITE",
+    duration: "(September 2022 - October 2022)"
   }
 ]

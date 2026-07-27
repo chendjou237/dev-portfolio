@@ -1,10 +1,10 @@
 export const contactsData = {
-    email: 'honorchendjou@gmail.com',
+    email: 'chenxhenor@gmail.com',
     phone: '+237650903784',
-    address: 'Total Ngousso, Rue 1221 ',
+    address: 'Yaoundé, Centre, Cameroon',
     github: 'https://github.com/chendjou237',
     facebook: 'https://www.instagram.com/iamchen2023/',
-    linkedIn: 'https://www.linkedin.com/in/honore-chenjou-183922360/',
+    linkedIn: 'https://www.linkedin.com/in/honorechendjou-chendjou-7b4ab820b',
     twitter: 'https://twitter.com/chendjou237',
     stackOverflow: 'https://stackoverflow.com/users/16226248/honore237',
     devUsername: "dev237",
